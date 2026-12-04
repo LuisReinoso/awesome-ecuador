@@ -108,6 +108,7 @@ Fuentes, organizaciones y herramientas para que periodistas y ciudadanía revise
 - [SRI-Xades-Signer](https://github.com/Juanja1306/SRI-Xades-Signer) - Librería Python para generar firmas digitales XML (XAdES-BES) compatibles con el SRI.
 - [SriYa](https://github.com/JJQuispillo/SriYa) - API open-source de facturación electrónica SRI en .NET, self-hosted (XML, firma digital, integración SRI).
 - [sri-cli](https://github.com/luismanuu/sri-cli) - CLI + MCP server para facturación electrónica SRI Ecuador: emitir y validar facturas desde terminal o agentes de IA.
+- [firma-sri](https://github.com/fiscalbase/firma-sri) - Firma y verifica comprobantes electrónicos del SRI con un certificado .p12 (XAdES-BES). TypeScript, Apache-2.0.
 - [go_ec_sri_invoice_signer](https://github.com/nelsonmarro/go_ec_sri_invoice_signer) - Implementación en Go del firmador de facturas electrónicas (XAdES-BES) para Ecuador.
 - [factura-electronica-ec](https://github.com/Dantell12/factura-electronica-ec) - Generador y firmador de comprobantes electrónicos del SRI.
 - [facturacionec](https://github.com/jonacastroeras/facturacionec) - Facturación open source para Ecuador.
@@ -118,6 +119,7 @@ Fuentes, organizaciones y herramientas para que periodistas y ciudadanía revise
 - [SriInvoiceProcessing](https://github.com/Wason1797/SriInvoiceProcessing) - Herramienta Python para extraer datos relevantes de facturas del SRI.
 - [tax-calculator](https://github.com/mario-m2/tax-calculator) - Plugin WordPress para cálculo de impuestos en Ecuador.
 - [sribot](https://github.com/cesardlinx/sribot) - Bot web para hacer devolución de impuestos en el SRI Ecuador.
+- [validator-ec](https://github.com/fiscalbase/validator-ec) - Valida cédulas, RUC y códigos postales ecuatorianos con las reglas que publica el SRI. TypeScript, sin dependencias, Apache-2.0.
 - [ViaSRI](https://github.com/egorky/ViaSRI) - Integración ERPNext ↔ SRI Ecuador: automatización de facturación electrónica y cumplimiento tributario.
 - [autotaxflow](https://github.com/alicelabs-llc/autotaxflow) - Motor automatizado de flujo tributario para Ecuador: integración SRI, generación de proformas, automatización de cumplimiento.
 - [ecu_ir_model](https://github.com/kevinplc191924/ecu_ir_model) - Calculadora automatizada de Impuesto a la Renta (IR) para Ecuador, en Python.
