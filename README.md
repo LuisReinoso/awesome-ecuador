@@ -92,9 +92,16 @@ Fuentes, organizaciones y herramientas para que periodistas y ciudadanía revise
 
 ### Código abierto
 
+- [agente-analista-sql-local](https://github.com/Eduardo12Pacheco/agente-analista-sql-local) - Agente con LLM local que responde preguntas en español sobre compras públicas del SERCOP (OCDS 2021) generando SQL de solo lectura sobre DuckDB. MIT.
+- [control-electoral](https://github.com/JGabriel1194/control-electoral) - Conteo paralelo de actas por JRV para las seccionales de 2026: app para veedores, validación, resultados y reparto de escaños. Sin licencia declarada.
+- [cpc-mini](https://github.com/DiegoFranciscoG/cpc-mini) - Clasificador de descripciones de compras públicas a códigos CPC, entrenado con datos OCDS del SERCOP y ejecutable en CPU. MIT.
+- [Ecuador Abierto](https://github.com/davo20019/ecuadorabierto) - Web, API y servidor MCP con compras públicas del SERCOP, presupuesto del MEF y el catálogo de datosabiertos.gob.ec. MIT.
 - [ecuador-procurement-networks](https://github.com/carluiredro/ecuador-procurement-networks) - Código y datos procesados de un artículo sobre riesgo de corrupción y oferta única en las redes de contratación pública subnacional (46.279 contratos, 2015-2021).
+- [Evaluador de transparencia LOTAIP](https://github.com/Mousse-x/Proyecto-titulacion) - Evalúa la transparencia LOTAIP de universidades públicas según la Resolución 053-DPE-CGAJ-2024, con datos del Portal Nacional de Transparencia. Sin licencia declarada.
 - [Kingfisher Collect](https://github.com/open-contracting/kingfisher-collect) - Descargador de datos OCDS de Open Contracting Partnership, con spiders para la API y la descarga masiva del SERCOP. Python, BSD-3.
 - [LUPA](https://github.com/DiegoFranciscoG/lupa) - Observatorio de 2,25 millones de procesos del SERCOP (2015-2026): precio comparado por ítem, fichas de entidades y empresas, señales de riesgo y consola SQL en el navegador. MIT.
+- [Observatorio de títulos públicos](https://github.com/jp1309/ecuador-deuda-dashboard) - Tablero diario de bonos del Estado, CETES y Notas del Tesoro con datos de las bolsas de valores de Quito y Guayaquil. Sin licencia declarada.
+- [SECCIONAL](https://github.com/Posli/SECCIONAL) - Digitalización local de actas de escrutinio del CNE con OCR y lectura de dígitos manuscritos, validación por reglas y revisión humana. Sin licencia declarada.
 - [Veedor](https://github.com/DweskZ/veedor) - Radar de riesgo sobre los datos OCDS del SERCOP con 10 indicadores basados en reglas, un expediente por proceso y agentes LLM que reúnen evidencia. Demo en veedor.ruraytech.com. MIT.
 
 ## Proyectos Open Source
@@ -136,6 +143,10 @@ Fuentes, organizaciones y herramientas para que periodistas y ciudadanía revise
 - [Ojo al Gasto](https://luisreinoso.dev/ojo-al-gasto/) ([código](https://github.com/LuisReinoso/ojo-al-gasto)) - Control ciudadano de las compras públicas municipales: cruza datos del SERCOP y la LOTAIP, genera alertas con base legal y preguntas para las entidades. Python, MIT.
 - [vehicle-catalog-ec](https://github.com/CharlieCardenasToledo/vehicle-catalog-ec) - API estática y gratuita del catálogo de vehículos de Ecuador, con datos abiertos del SRI. MIT.
 - [voto-territorial-ecuador](https://github.com/Michaeljo112/voto-territorial-ecuador) - Datos y código reproducible sobre territorio, condiciones socioeconómicas y voto a nivel parroquial (INEC 2022, CNE 2025). MIT.
+- [ecuador-law](https://github.com/lexifina/ecuador-law) - Legislación ecuatoriana como historial git, con un commit por versión vigente tomada del Registro Oficial, con API y MCP. Aportes en CC0.
+- [ecuador-law-caselaw](https://github.com/lexifina/ecuador-law-caselaw) - Sentencias de la Corte Constitucional del Ecuador como historial git, una por commit fechado el día de la decisión. Aportes en CC0.
+- [ecuador-opendata-downloaders](https://github.com/Jangamarca89/ecuador-opendata-downloaders) - Descargadores en Python para INEC, SERCOP (OCDS), SNGR y datosabiertos.gob.ec, con descargas reanudables y verificación. MIT.
+- [morlaco](https://github.com/NezuSas/morlaco) - Datos abiertos diarios de servicios públicos de Cuenca: recolección de basura, cortes de agua y luz, farmacias de turno y feed GTFS de buses. Código MIT.
 
 ### Gobierno Electrónico
 
