@@ -61,6 +61,7 @@ Fuentes, organizaciones y herramientas para que periodistas y ciudadanía revise
 
 ### Datos y portales oficiales
 
+- [API de proyectos de ley (Asamblea Nacional)](https://leyes.asambleanacional.gob.ec/apiconsulta/api/getProjectsByFilter?parPresentationDateFrom=2026-01-01&parPresentationDateTo=2026-12-31&parProcedure=&parDescription=&parFase=Todas&parCommission=0&parProposer=&parUnified=false) - Consulta en JSON, sin clave, de proyectos de ley por fecha, fase, comisión y proponente. El enlace muestra los de 2026. Sin documentación oficial conocida.
 - [Buscador de la Corte Constitucional](https://buscador.corteconstitucional.gob.ec/) - Buscador de sentencias, causas y dictámenes de la Corte Constitucional del Ecuador.
 - [Consulta de compañías (Superintendencia de Compañías)](https://appscvsgen.supercias.gob.ec/consultaCompanias/societario/busquedaCompanias.jsf) - Portal de información para consultar compañías por número de expediente, RUC o nombre.
 - [Consulta de procesos judiciales (Función Judicial)](https://procesosjudiciales.funcionjudicial.gob.ec/) - Consulta externa de procesos judiciales de la Función Judicial.
@@ -91,11 +92,15 @@ Fuentes, organizaciones y herramientas para que periodistas y ciudadanía revise
 - [ICIJ Offshore Leaks Database](https://offshoreleaks.icij.org/) - Base de entidades offshore, accionistas e intermediarios de Panama Papers, Paradise Papers, Pandora Papers y otras filtraciones, con resultados vinculados a Ecuador.
 - [OCP Data Registry: Ecuador](https://data.open-contracting.org/es/publication/110) - Ficha de Open Contracting Partnership con los datos OCDS del SERCOP desde enero de 2015, descargables en JSON, CSV y Excel bajo licencia CC BY 3.0 EC.
 - [OpenSanctions: Ecuador](https://www.opensanctions.org/countries/ec/) - 1401 entidades vinculadas a Ecuador, entre ellas 1096 personas expuestas políticamente, sancionados y personas buscadas.
+- [VerDat: Ecuador](https://verdat.com/paises/ecuador) - Siete fuentes oficiales de Ecuador (SERCOP, SRI, Superintendencia de Compañías, INEC y votaciones del Pleno, entre otras) en tablas con opción de descarga en CSV, dentro de una plataforma de 17 países.
 
 ### Código abierto
 
 - [agente-analista-sql-local](https://github.com/Eduardo12Pacheco/agente-analista-sql-local) - Agente con LLM local que responde preguntas en español sobre compras públicas del SERCOP (OCDS 2021) generando SQL de solo lectura sobre DuckDB. MIT.
+- [botica](https://github.com/DiegoFranciscoG/botica) - Compras de 804 medicinas por hospitales públicos con datos del SERCOP, lista de lo que no han vuelto a comprar y pedido de información listo para enviar. MIT.
 - [control-electoral](https://github.com/JGabriel1194/control-electoral) - Conteo paralelo de actas por JRV para las seccionales de 2026: app para veedores, validación, resultados y reparto de escaños. Sin licencia declarada.
+- [coopradar](https://github.com/anthonylopez-dev/coopradar) - Indicadores mensuales de riesgo de 242 cooperativas de ahorro y crédito con datos de la SEPS (2015-2026), comparación entre pares y estrés de solvencia. MIT.
+- [corriente](https://github.com/DiegoFranciscoG/corriente) - Avisos de cortes de luz programados de las distribuidoras, convertidos en datos con mapa y CSV. Cobertura todavía parcial. MIT.
 - [cpc-mini](https://github.com/DiegoFranciscoG/cpc-mini) - Clasificador de descripciones de compras públicas a códigos CPC, entrenado con datos OCDS del SERCOP y ejecutable en CPU. MIT.
 - [cuidadatos](https://github.com/LuisReinoso/cuidadatos) - Revisa antes de publicar que un proyecto de datos cívicos no exponga datos personales: cédulas y RUC de personas naturales, nombres junto a RUC enmascarados, aviso de privacidad (LOPDP art. 12), rastreadores e historial de git. Acción de GitHub y lista de verificación. MIT.
 - [Ecuador Abierto](https://github.com/davo20019/ecuadorabierto) - Web, API y servidor MCP con compras públicas del SERCOP, presupuesto del MEF y el catálogo de datosabiertos.gob.ec. MIT.
@@ -120,7 +125,6 @@ Fuentes, organizaciones y herramientas para que periodistas y ciudadanía revise
 - [sri-cli](https://github.com/luismanuu/sri-cli) - CLI + MCP server para facturación electrónica SRI Ecuador: emitir y validar facturas desde terminal o agentes de IA.
 - [firma-sri](https://github.com/fiscalbase/firma-sri) - Firma y verifica comprobantes electrónicos del SRI con un certificado .p12 (XAdES-BES). TypeScript, Apache-2.0.
 - [go_ec_sri_invoice_signer](https://github.com/nelsonmarro/go_ec_sri_invoice_signer) - Implementación en Go del firmador de facturas electrónicas (XAdES-BES) para Ecuador.
-- [factura-electronica-ec](https://github.com/Dantell12/factura-electronica-ec) - Generador y firmador de comprobantes electrónicos del SRI.
 - [facturacionec](https://github.com/jonacastroeras/facturacionec) - Facturación open source para Ecuador.
 - [odoo-ecuador](https://github.com/odoo-ecuador/odoo-ecuador) - Localización ecuatoriana para Odoo (ERP open source), con módulos de facturación, contabilidad y finanzas adaptados a Ecuador.
 - [sri-mcp](https://github.com/smooth-coder/sri-mcp) - Servidor MCP para descargar documentos del SRI Ecuador.
@@ -147,6 +151,7 @@ Fuentes, organizaciones y herramientas para que periodistas y ciudadanía revise
 - [ecuadorian-legal-codes](https://github.com/alicelabs-llc/ecuadorian-legal-codes) - Legislación ecuatoriana en JSON legible por máquina: COIP, COGEP, CC, CT, CRE, CNJ (3,847+ artículos). Ideal para RAG legal, compliance, NLP y fine-tuning de LLMs. MIT.
 - [Ojo al Gasto](https://luisreinoso.dev/ojo-al-gasto/) ([código](https://github.com/LuisReinoso/ojo-al-gasto)) - Control ciudadano de las compras públicas municipales: cruza datos del SERCOP y la LOTAIP, genera alertas con base legal y preguntas para las entidades. Python, MIT.
 - [Ojo al Lote](https://luisreinoso.dev/ojo-al-lote/) ([código](https://github.com/LuisReinoso/ojo-al-lote)) - Antes de comprar un lote en Quito, compara el área anunciada con el catastro y el PUGS 2024 del Municipio: fraccionamiento, lote mínimo, zonas de riesgo y documentos que pedir. Sitio estático, sin datos personales. MIT.
+- [rag-registro-oficial-ec](https://github.com/marcosbenjamin44/rag-registro-oficial-ec) - Preguntas en español sobre 1.162 ediciones del Registro Oficial con modelos locales, citas de fuente y abstención; incluye conjunto de evaluación. MIT.
 - [vehicle-catalog-ec](https://github.com/CharlieCardenasToledo/vehicle-catalog-ec) - API estática y gratuita del catálogo de vehículos de Ecuador, con datos abiertos del SRI. MIT.
 - [voto-territorial-ecuador](https://github.com/Michaeljo112/voto-territorial-ecuador) - Datos y código reproducible sobre territorio, condiciones socioeconómicas y voto a nivel parroquial (INEC 2022, CNE 2025). MIT.
 - [ecuador-law](https://github.com/lexifina/ecuador-law) - Legislación ecuatoriana como historial git, con un commit por versión vigente tomada del Registro Oficial, con API y MCP. Aportes en CC0.
