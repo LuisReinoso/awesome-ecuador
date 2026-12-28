@@ -35,6 +35,8 @@ Inspirada en el formato [awesome-list](https://github.com/sindresorhus/awesome).
 - [Drupal Ecuador](https://groups.drupal.org/ecuador) - Nexo de los grupos locales de Drupal en el país.
 - [Quito Lambda](https://www.meetup.com/Quito-Lambda-Meetup/) - La comunidad de programación funcional más grande de Ecuador, apoyada por Stack Builders. Encuentros el último miércoles de cada mes.
 - [AI Tinkerers Quito](https://quito.aitinkerers.org/) - Meetup de builders de IA hands-on (demos en vivo, sin slides), parte de la red global AI Tinkerers y organizado por Tribu IA.
+- [AWS Student Builder Group ULEAM](https://www.meetup.com/aws-sbg-at-universidad-laica-eloy-alfaro-de-manabi/) - Comunidad estudiantil de Manta sobre tecnologías de AWS. Organizó la SpookyThon 2026.
+- [Club de IA ULEAM](https://iauleam.club/) - Club de inteligencia artificial de la ULEAM, en Manta.
 
 ## Eventos y Conferencias
 
